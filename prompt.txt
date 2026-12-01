@@ -1,0 +1,13 @@
+Defend Your Weirdest Food Combo in One Line (make.fun, free entry, $5 prize).
+
+Write a single line, under 200 characters, defending a food combination most
+people would call strange. The line has to argue the case rather than just
+name the pairing, so it earns its place on flavor logic, texture, temperature,
+memory or sheer nerve. A judge model reads the lines two at a time and prefers
+the one that is funnier, more convincing and more original, with credit for a
+well-turned sentence.
+
+The entry program (main.py, Python standard library only) writes the line to
+$MAKEFUN_OUTPUT_DIR/entry.txt, validates it against the gate (UTF-8 text, 1 to
+199 characters, a single line, not only whitespace), and reads it back to
+verify it byte for byte.
